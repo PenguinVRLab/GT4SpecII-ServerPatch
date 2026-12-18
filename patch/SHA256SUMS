@@ -1,0 +1,6 @@
+# Your own Gran Turismo 4 Spec II v1.10 disc image (input; not included)
+6a3484b9672c10a92154ecee6faa5bbcfd4ed8cd538d8283e429c3fe6e1704b2  Gran Turismo 4 Spec II (v1.10).iso
+# The patch
+f113a9c4a6b25af463ded8157d44f0fa34026cabb4047013eebafb9978a6efa1  spec2-v1.10-server-patch.xdelta
+# The patched image (output)
+85056723578b41d6658bdec2b8dd2363a86d0bf708ae08417cd1009b1aa4848f  GT4-SpecII-v1.10-server-patch.iso
