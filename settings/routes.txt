@@ -1,0 +1,4 @@
+;For a real PS2: GT4SpecII-Server's MitmDNS/static/routes.txt. Set the console's DNS to the server and replace
+;192.0.2.10 with the server's LAN address.
+gt4-pubeta.muis.pdonline.scea.com,Redirect,192.0.2.10
+gt4-pubeta.svo.pdonline.scea.com,Redirect,192.0.2.10

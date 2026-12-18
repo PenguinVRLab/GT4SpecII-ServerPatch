@@ -1,0 +1,14 @@
+GT4SpecII-ServerPatch
+
+The files written for this project (README.md, NOTICE, settings/, patch/SHA256SUMS and the script edits the patch
+applies) are licensed under the GNU General Public License version 3 (see LICENSE).
+
+patch/spec2-v1.10-server-patch.xdelta is a binary difference against your own copy of Gran Turismo 4 Spec II v1.10.
+The game data it changes belongs to its rights holders and to the authors of the Spec II mod; no license over that
+data is granted here. The patch carries only the bytes it changes, about 10 KB in all, inside three of the game's
+compressed scripts, the game's file index and the boot file (a 64-byte public key and five bytes of padding). It
+contains no complete game file or script and no BIOS: applied to an image of zeros, it rebuilds none of them. The one
+key it carries is the public half of the GT4SpecII-Server project key, which that project publishes in its source.
+
+Gran Turismo is a trademark of Sony Interactive Entertainment. This project is not affiliated with or endorsed by Sony
+Interactive Entertainment or Polyphony Digital.
